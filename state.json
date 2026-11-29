@@ -23,7 +23,8 @@
   "Type 1 vs Type 2 Errors Explained | AP Stats 2027",
   "SAT Math Help: Solving Exponential Equations Step-by-Step",
   "Colonial America APUSH: Unit 2 Review & Exam Help 2027",
-  "Stop Block Studying! | Study Skills Hack 2027"
+  "Stop Block Studying! | Study Skills Hack 2027",
+  "Functions and Transformations Algebra 2: Step-by-Step Guide"
  ],
  "topics": [
   "P-value Interpretation in AP Statistics",
@@ -49,7 +50,8 @@
   "AP Statistics Type 1 vs Type 2 Error",
   "SAT Math Exponents",
   "Colonial America 1607 to 1754 AP US History Overview",
-  "Interleaving Study Technique"
+  "Interleaving Study Technique",
+  "Functions and transformations"
  ],
  "openers": [
   "AP in 40 seconds",
@@ -75,7 +77,8 @@
   "AP in 40 seconds",
   "Can you solve it?",
   "open with a bold claim, then promise to prove it",
-  "Study hack"
+  "Study hack",
+  "open with a bold claim, then promise to prove it"
  ],
  "series": [],
  "done": {
@@ -132,6 +135,9 @@
   "2026-11-28": [
    "long",
    "short"
+  ],
+  "2026-11-29": [
+   "long"
   ]
  },
  "playlists": {
@@ -139,14 +145,15 @@
   "Biology Lessons": "PLJBhzLL1-AG4",
   "Geometry Lessons": "PLV1IsEkwUQ2g",
   "SAT Math Lessons": "PLcm_EvtiTsWw",
-  "AP US History Lessons": "PLUxnmQnqP3uI"
+  "AP US History Lessons": "PLUxnmQnqP3uI",
+  "Algebra 2 Lessons": "PLDZMxDbutGXU"
  },
  "last_long": {
-  "title": "Colonial America APUSH: Unit 2 Review & Exam Help 2027",
-  "url": "https://youtu.be/a1QXetTjOds"
+  "title": "Functions and Transformations Algebra 2: Step-by-Step Guide",
+  "url": "https://youtu.be/rRrTZZJxo40"
  },
  "course_rot": {
-  "math": 2,
+  "math": 3,
   "science": 1,
   "exam": 1,
   "humanities": 1
@@ -156,6 +163,7 @@
   "Biology": 1,
   "Geometry": 2,
   "SAT Math": 1,
-  "AP US History": 1
+  "AP US History": 1,
+  "Algebra 2": 1
  }
 }
