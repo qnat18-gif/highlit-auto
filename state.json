@@ -25,7 +25,9 @@
   "Colonial America APUSH: Unit 2 Review & Exam Help 2027",
   "Stop Block Studying! | Study Skills Hack 2027",
   "Functions and Transformations Algebra 2: Step-by-Step Guide",
-  "ACT Math Help: Difference of Squares Shortcut for 2027"
+  "ACT Math Help: Difference of Squares Shortcut for 2027",
+  "Atomic Structure and Periodic Table Chemistry: Step-by-Step",
+  "Physics help canada projectile motion: Parallel Force Setup"
  ],
  "topics": [
   "P-value Interpretation in AP Statistics",
@@ -53,7 +55,9 @@
   "Colonial America 1607 to 1754 AP US History Overview",
   "Interleaving Study Technique",
   "Functions and transformations",
-  "SAT Math System of Equations Difference of Squares"
+  "SAT Math System of Equations Difference of Squares",
+  "atomic structure and periodic trends",
+  "Physics Projectile Motion and Forces"
  ],
  "openers": [
   "AP in 40 seconds",
@@ -81,7 +85,9 @@
   "open with a bold claim, then promise to prove it",
   "Study hack",
   "open with a bold claim, then promise to prove it",
-  "SAT Math in 40 seconds"
+  "SAT Math in 40 seconds",
+  "open with a bold claim, then promise to prove it",
+  "Common mistake"
  ],
  "series": [],
  "done": {
@@ -144,6 +150,10 @@
   ],
   "2026-11-30": [
    "short"
+  ],
+  "2026-12-01": [
+   "long",
+   "short"
   ]
  },
  "playlists": {
@@ -152,15 +162,16 @@
   "Geometry Lessons": "PLV1IsEkwUQ2g",
   "SAT Math Lessons": "PLcm_EvtiTsWw",
   "AP US History Lessons": "PLUxnmQnqP3uI",
-  "Algebra 2 Lessons": "PLDZMxDbutGXU"
+  "Algebra 2 Lessons": "PLDZMxDbutGXU",
+  "Chemistry Lessons": "PLIOg6Q8ata1Q"
  },
  "last_long": {
-  "title": "Functions and Transformations Algebra 2: Step-by-Step Guide",
-  "url": "https://youtu.be/rRrTZZJxo40"
+  "title": "Atomic Structure and Periodic Table Chemistry: Step-by-Step",
+  "url": "https://youtu.be/imxTbeazAn0"
  },
  "course_rot": {
   "math": 3,
-  "science": 1,
+  "science": 2,
   "exam": 1,
   "humanities": 1
  },
@@ -170,6 +181,7 @@
   "Geometry": 2,
   "SAT Math": 1,
   "AP US History": 1,
-  "Algebra 2": 1
+  "Algebra 2": 1,
+  "Chemistry": 1
  }
 }
