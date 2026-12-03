@@ -28,7 +28,9 @@
   "ACT Math Help: Difference of Squares Shortcut for 2027",
   "Atomic Structure and Periodic Table Chemistry: Step-by-Step",
   "Physics help canada projectile motion: Parallel Force Setup",
-  "Mental math help: Square 75 fast for 2027 exams"
+  "Mental math help: Square 75 fast for 2027 exams",
+  "Coordinate Geometry ACT Math: Midpoint & Distance Formula 2027",
+  "Confidence Intervals AP Stats 2027"
  ],
  "topics": [
   "P-value Interpretation in AP Statistics",
@@ -59,7 +61,9 @@
   "SAT Math System of Equations Difference of Squares",
   "atomic structure and periodic trends",
   "Physics Projectile Motion and Forces",
-  "Squaring numbers ending in 5"
+  "Squaring numbers ending in 5",
+  "Coordinate Geometry Midpoint and Distance Formulas",
+  "AP Statistics Confidence Intervals"
  ],
  "openers": [
   "AP in 40 seconds",
@@ -90,7 +94,9 @@
   "SAT Math in 40 seconds",
   "open with a bold claim, then promise to prove it",
   "Common mistake",
-  "Mental math trick"
+  "Mental math trick",
+  "open with a bold claim, then promise to prove it",
+  "AP in 40 seconds"
  ],
  "series": [],
  "done": {
@@ -160,6 +166,10 @@
   ],
   "2026-12-02": [
    "short"
+  ],
+  "2026-12-03": [
+   "long",
+   "short"
   ]
  },
  "playlists": {
@@ -169,16 +179,17 @@
   "SAT Math Lessons": "PLcm_EvtiTsWw",
   "AP US History Lessons": "PLUxnmQnqP3uI",
   "Algebra 2 Lessons": "PLDZMxDbutGXU",
-  "Chemistry Lessons": "PLIOg6Q8ata1Q"
+  "Chemistry Lessons": "PLIOg6Q8ata1Q",
+  "ACT Math Lessons": "PLbPRUrQd2Ruo"
  },
  "last_long": {
-  "title": "Atomic Structure and Periodic Table Chemistry: Step-by-Step",
-  "url": "https://youtu.be/imxTbeazAn0"
+  "title": "Coordinate Geometry ACT Math: Midpoint & Distance Formula 2027",
+  "url": "https://youtu.be/KMk6HTQXPMs"
  },
  "course_rot": {
   "math": 3,
   "science": 2,
-  "exam": 1,
+  "exam": 2,
   "humanities": 1
  },
  "curriculum": {
@@ -188,6 +199,7 @@
   "SAT Math": 1,
   "AP US History": 1,
   "Algebra 2": 1,
-  "Chemistry": 1
+  "Chemistry": 1,
+  "ACT Math": 3
  }
 }
