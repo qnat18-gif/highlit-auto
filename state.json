@@ -31,7 +31,9 @@
   "Mental math help: Square 75 fast for 2027 exams",
   "Coordinate Geometry ACT Math: Midpoint & Distance Formula 2027",
   "Confidence Intervals AP Stats 2027",
-  "SAT Math Help: Sum of Solutions Practice for 2027"
+  "SAT Math Help: Sum of Solutions Practice for 2027",
+  "Land Based Empires AP World History: Unit 3 Review for 2027",
+  "Memory Help: The Feynman Technique for Exams 2027"
  ],
  "topics": [
   "P-value Interpretation in AP Statistics",
@@ -65,7 +67,9 @@
   "Squaring numbers ending in 5",
   "Coordinate Geometry Midpoint and Distance Formulas",
   "AP Statistics Confidence Intervals",
-  "Sum of Solutions SAT Math"
+  "Sum of Solutions SAT Math",
+  "Land-based empires AP World History",
+  "Memory Help Study Hack"
  ],
  "openers": [
   "AP in 40 seconds",
@@ -99,7 +103,9 @@
   "Mental math trick",
   "open with a bold claim, then promise to prove it",
   "AP in 40 seconds",
-  "Can you solve it?"
+  "Can you solve it?",
+  "open with a quick challenge question to the viewer",
+  "Study hack"
  ],
  "series": [],
  "done": {
@@ -176,6 +182,10 @@
   ],
   "2026-12-04": [
    "short"
+  ],
+  "2026-12-05": [
+   "long",
+   "short"
   ]
  },
  "playlists": {
@@ -186,17 +196,18 @@
   "AP US History Lessons": "PLUxnmQnqP3uI",
   "Algebra 2 Lessons": "PLDZMxDbutGXU",
   "Chemistry Lessons": "PLIOg6Q8ata1Q",
-  "ACT Math Lessons": "PLbPRUrQd2Ruo"
+  "ACT Math Lessons": "PLbPRUrQd2Ruo",
+  "AP World History Lessons": "PLQeAGqfrnLHw"
  },
  "last_long": {
-  "title": "Coordinate Geometry ACT Math: Midpoint & Distance Formula 2027",
-  "url": "https://youtu.be/KMk6HTQXPMs"
+  "title": "Land Based Empires AP World History: Unit 3 Review for 2027",
+  "url": "https://youtu.be/JQmLdVm3V_0"
  },
  "course_rot": {
   "math": 3,
   "science": 2,
   "exam": 2,
-  "humanities": 1
+  "humanities": 2
  },
  "curriculum": {
   "Algebra 1": 1,
@@ -206,6 +217,7 @@
   "AP US History": 1,
   "Algebra 2": 1,
   "Chemistry": 1,
-  "ACT Math": 3
+  "ACT Math": 3,
+  "AP World History": 3
  }
 }
