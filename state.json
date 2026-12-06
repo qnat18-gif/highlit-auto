@@ -33,7 +33,9 @@
   "Confidence Intervals AP Stats 2027",
   "SAT Math Help: Sum of Solutions Practice for 2027",
   "Land Based Empires AP World History: Unit 3 Review for 2027",
-  "Memory Help: The Feynman Technique for Exams 2027"
+  "Memory Help: The Feynman Technique for Exams 2027",
+  "Exponential and Logarithmic Functions Precalculus: Step-by-Step",
+  "Algebra 2 help: Vertex Form of a Quadratic Equation"
  ],
  "topics": [
   "P-value Interpretation in AP Statistics",
@@ -69,7 +71,9 @@
   "AP Statistics Confidence Intervals",
   "Sum of Solutions SAT Math",
   "Land-based empires AP World History",
-  "Memory Help Study Hack"
+  "Memory Help Study Hack",
+  "exponential and logarithmic functions precalculus",
+  "Algebra 2 Vertex Form"
  ],
  "openers": [
   "AP in 40 seconds",
@@ -105,7 +109,9 @@
   "AP in 40 seconds",
   "Can you solve it?",
   "open with a quick challenge question to the viewer",
-  "Study hack"
+  "Study hack",
+  "open with a relatable student problem",
+  "Formula you must know"
  ],
  "series": [],
  "done": {
@@ -186,6 +192,10 @@
   "2026-12-05": [
    "long",
    "short"
+  ],
+  "2026-12-06": [
+   "long",
+   "short"
   ]
  },
  "playlists": {
@@ -197,14 +207,15 @@
   "Algebra 2 Lessons": "PLDZMxDbutGXU",
   "Chemistry Lessons": "PLIOg6Q8ata1Q",
   "ACT Math Lessons": "PLbPRUrQd2Ruo",
-  "AP World History Lessons": "PLQeAGqfrnLHw"
+  "AP World History Lessons": "PLQeAGqfrnLHw",
+  "Precalculus Lessons": "PLMPh5jJMiPTI"
  },
  "last_long": {
-  "title": "Land Based Empires AP World History: Unit 3 Review for 2027",
-  "url": "https://youtu.be/JQmLdVm3V_0"
+  "title": "Exponential and Logarithmic Functions Precalculus: Step-by-Step",
+  "url": "https://youtu.be/VFJyhO22yo4"
  },
  "course_rot": {
-  "math": 3,
+  "math": 4,
   "science": 2,
   "exam": 2,
   "humanities": 2
@@ -218,6 +229,7 @@
   "Algebra 2": 1,
   "Chemistry": 1,
   "ACT Math": 3,
-  "AP World History": 3
+  "AP World History": 3,
+  "Precalculus": 3
  }
 }
