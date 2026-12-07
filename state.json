@@ -35,7 +35,8 @@
   "Land Based Empires AP World History: Unit 3 Review for 2027",
   "Memory Help: The Feynman Technique for Exams 2027",
   "Exponential and Logarithmic Functions Precalculus: Step-by-Step",
-  "Algebra 2 help: Vertex Form of a Quadratic Equation"
+  "Algebra 2 help: Vertex Form of a Quadratic Equation",
+  "SAT Math Help: Evaluate Composite Functions Step by Step"
  ],
  "topics": [
   "P-value Interpretation in AP Statistics",
@@ -73,7 +74,8 @@
   "Land-based empires AP World History",
   "Memory Help Study Hack",
   "exponential and logarithmic functions precalculus",
-  "Algebra 2 Vertex Form"
+  "Algebra 2 Vertex Form",
+  "SAT Math Function Substitution"
  ],
  "openers": [
   "AP in 40 seconds",
@@ -111,7 +113,8 @@
   "open with a quick challenge question to the viewer",
   "Study hack",
   "open with a relatable student problem",
-  "Formula you must know"
+  "Formula you must know",
+  "SAT Math in 40 seconds"
  ],
  "series": [],
  "done": {
@@ -195,6 +198,9 @@
   ],
   "2026-12-06": [
    "long",
+   "short"
+  ],
+  "2026-12-07": [
    "short"
   ]
  },
