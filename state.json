@@ -36,7 +36,8 @@
   "Memory Help: The Feynman Technique for Exams 2027",
   "Exponential and Logarithmic Functions Precalculus: Step-by-Step",
   "Algebra 2 help: Vertex Form of a Quadratic Equation",
-  "SAT Math Help: Evaluate Composite Functions Step by Step"
+  "SAT Math Help: Evaluate Composite Functions Step by Step",
+  "Chemistry help: Finding Molar Mass Step by Step"
  ],
  "topics": [
   "P-value Interpretation in AP Statistics",
@@ -75,7 +76,8 @@
   "Memory Help Study Hack",
   "exponential and logarithmic functions precalculus",
   "Algebra 2 Vertex Form",
-  "SAT Math Function Substitution"
+  "SAT Math Function Substitution",
+  "Chemistry molar mass calculation"
  ],
  "openers": [
   "AP in 40 seconds",
@@ -114,7 +116,8 @@
   "Study hack",
   "open with a relatable student problem",
   "Formula you must know",
-  "SAT Math in 40 seconds"
+  "SAT Math in 40 seconds",
+  "Common mistake"
  ],
  "series": [],
  "done": {
@@ -201,6 +204,9 @@
    "short"
   ],
   "2026-12-07": [
+   "short"
+  ],
+  "2026-12-08": [
    "short"
   ]
  },
