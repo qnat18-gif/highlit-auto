@@ -38,7 +38,9 @@
   "Algebra 2 help: Vertex Form of a Quadratic Equation",
   "SAT Math Help: Evaluate Composite Functions Step by Step",
   "Chemistry help: Finding Molar Mass Step by Step",
-  "Mental math help: Square 65 fast for your exams"
+  "Mental math help: Square 65 fast for your exams",
+  "SAT Reading and Writing Words in Context: Step-by-Step Guide 2027",
+  "AP US History Unit 3: Articles of Confederation vs Constitution"
  ],
  "topics": [
   "P-value Interpretation in AP Statistics",
@@ -79,7 +81,9 @@
   "Algebra 2 Vertex Form",
   "SAT Math Function Substitution",
   "Chemistry molar mass calculation",
-  "Mental Math Help: Squaring Numbers Ending in 5"
+  "Mental Math Help: Squaring Numbers Ending in 5",
+  "Words in context SAT Reading & Writing",
+  "AP US History"
  ],
  "openers": [
   "AP in 40 seconds",
@@ -120,7 +124,9 @@
   "Formula you must know",
   "SAT Math in 40 seconds",
   "Common mistake",
-  "Mental math trick"
+  "Mental math trick",
+  "open with a relatable student problem",
+  "AP in 40 seconds"
  ],
  "series": [],
  "done": {
@@ -214,6 +220,10 @@
   ],
   "2026-12-09": [
    "short"
+  ],
+  "2026-12-10": [
+   "long",
+   "short"
   ]
  },
  "playlists": {
@@ -226,16 +236,17 @@
   "Chemistry Lessons": "PLIOg6Q8ata1Q",
   "ACT Math Lessons": "PLbPRUrQd2Ruo",
   "AP World History Lessons": "PLQeAGqfrnLHw",
-  "Precalculus Lessons": "PLMPh5jJMiPTI"
+  "Precalculus Lessons": "PLMPh5jJMiPTI",
+  "SAT Reading & Writing Lessons": "PLEqEGHfp2lGk"
  },
  "last_long": {
-  "title": "Exponential and Logarithmic Functions Precalculus: Step-by-Step",
-  "url": "https://youtu.be/VFJyhO22yo4"
+  "title": "SAT Reading and Writing Words in Context: Step-by-Step Guide 2027",
+  "url": "https://youtu.be/AzfMS4AFHxo"
  },
  "course_rot": {
   "math": 4,
   "science": 2,
-  "exam": 2,
+  "exam": 3,
   "humanities": 2
  },
  "curriculum": {
@@ -248,6 +259,7 @@
   "Chemistry": 1,
   "ACT Math": 3,
   "AP World History": 3,
-  "Precalculus": 3
+  "Precalculus": 3,
+  "SAT Reading & Writing": 1
  }
 }
