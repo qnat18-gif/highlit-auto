@@ -40,7 +40,8 @@
   "Chemistry help: Finding Molar Mass Step by Step",
   "Mental math help: Square 65 fast for your exams",
   "SAT Reading and Writing Words in Context: Step-by-Step Guide 2027",
-  "AP US History Unit 3: Articles of Confederation vs Constitution"
+  "AP US History Unit 3: Articles of Confederation vs Constitution",
+  "Geometry help: Solve for x Practice for 2027 Exams"
  ],
  "topics": [
   "P-value Interpretation in AP Statistics",
@@ -83,7 +84,8 @@
   "Chemistry molar mass calculation",
   "Mental Math Help: Squaring Numbers Ending in 5",
   "Words in context SAT Reading & Writing",
-  "AP US History"
+  "AP US History",
+  "Geometry help"
  ],
  "openers": [
   "AP in 40 seconds",
@@ -126,7 +128,8 @@
   "Common mistake",
   "Mental math trick",
   "open with a relatable student problem",
-  "AP in 40 seconds"
+  "AP in 40 seconds",
+  "Can you solve it?"
  ],
  "series": [],
  "done": {
@@ -223,6 +226,9 @@
   ],
   "2026-12-10": [
    "long",
+   "short"
+  ],
+  "2026-12-11": [
    "short"
   ]
  },
