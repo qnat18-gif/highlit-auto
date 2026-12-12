@@ -41,7 +41,9 @@
   "Mental math help: Square 65 fast for your exams",
   "SAT Reading and Writing Words in Context: Step-by-Step Guide 2027",
   "AP US History Unit 3: Articles of Confederation vs Constitution",
-  "Geometry help: Solve for x Practice for 2027 Exams"
+  "Geometry help: Solve for x Practice for 2027 Exams",
+  "ap gov interactions among branches: Checks and Balances 2027",
+  "Boost Grades Fast | Study Skills Hack for 2027"
  ],
  "topics": [
   "P-value Interpretation in AP Statistics",
@@ -85,7 +87,9 @@
   "Mental Math Help: Squaring Numbers Ending in 5",
   "Words in context SAT Reading & Writing",
   "AP US History",
-  "Geometry help"
+  "Geometry help",
+  "Interactions among the branches of government",
+  "Interleaving Study Hack"
  ],
  "openers": [
   "AP in 40 seconds",
@@ -129,7 +133,9 @@
   "Mental math trick",
   "open with a relatable student problem",
   "AP in 40 seconds",
-  "Can you solve it?"
+  "Can you solve it?",
+  "open with a bold claim, then promise to prove it",
+  "Study hack"
  ],
  "series": [],
  "done": {
@@ -230,6 +236,10 @@
   ],
   "2026-12-11": [
    "short"
+  ],
+  "2026-12-12": [
+   "long",
+   "short"
   ]
  },
  "playlists": {
@@ -243,17 +253,18 @@
   "ACT Math Lessons": "PLbPRUrQd2Ruo",
   "AP World History Lessons": "PLQeAGqfrnLHw",
   "Precalculus Lessons": "PLMPh5jJMiPTI",
-  "SAT Reading & Writing Lessons": "PLEqEGHfp2lGk"
+  "SAT Reading & Writing Lessons": "PLEqEGHfp2lGk",
+  "AP US Government Lessons": "PLCHqscW6slsA"
  },
  "last_long": {
-  "title": "SAT Reading and Writing Words in Context: Step-by-Step Guide 2027",
-  "url": "https://youtu.be/AzfMS4AFHxo"
+  "title": "ap gov interactions among branches: Checks and Balances 2027",
+  "url": "https://youtu.be/zw-8CSZtDdU"
  },
  "course_rot": {
   "math": 4,
   "science": 2,
   "exam": 3,
-  "humanities": 2
+  "humanities": 3
  },
  "curriculum": {
   "Algebra 1": 1,
@@ -266,6 +277,7 @@
   "ACT Math": 3,
   "AP World History": 3,
   "Precalculus": 3,
-  "SAT Reading & Writing": 1
+  "SAT Reading & Writing": 1,
+  "AP US Government": 2
  }
 }
