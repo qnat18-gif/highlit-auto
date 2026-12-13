@@ -43,7 +43,9 @@
   "AP US History Unit 3: Articles of Confederation vs Constitution",
   "Geometry help: Solve for x Practice for 2027 Exams",
   "ap gov interactions among branches: Checks and Balances 2027",
-  "Boost Grades Fast | Study Skills Hack for 2027"
+  "Boost Grades Fast | Study Skills Hack for 2027",
+  "SOH CAH TOA Trigonometry for Beginners: Step by Step",
+  "Physics Help: Ohm's Law Current Calculation for 2027"
  ],
  "topics": [
   "P-value Interpretation in AP Statistics",
@@ -89,7 +91,9 @@
   "AP US History",
   "Geometry help",
   "Interactions among the branches of government",
-  "Interleaving Study Hack"
+  "Interleaving Study Hack",
+  "SOH CAH TOA Trigonometry",
+  "Physics Help: Ohm's Law Current Calculation"
  ],
  "openers": [
   "AP in 40 seconds",
@@ -135,7 +139,9 @@
   "AP in 40 seconds",
   "Can you solve it?",
   "open with a bold claim, then promise to prove it",
-  "Study hack"
+  "Study hack",
+  "open with a relatable student problem",
+  "Formula you must know"
  ],
  "series": [],
  "done": {
@@ -240,6 +246,10 @@
   "2026-12-12": [
    "long",
    "short"
+  ],
+  "2026-12-13": [
+   "long",
+   "short"
   ]
  },
  "playlists": {
@@ -254,14 +264,15 @@
   "AP World History Lessons": "PLQeAGqfrnLHw",
   "Precalculus Lessons": "PLMPh5jJMiPTI",
   "SAT Reading & Writing Lessons": "PLEqEGHfp2lGk",
-  "AP US Government Lessons": "PLCHqscW6slsA"
+  "AP US Government Lessons": "PLCHqscW6slsA",
+  "Trigonometry Lessons": "PLd24jtKQ6YbA"
  },
  "last_long": {
-  "title": "ap gov interactions among branches: Checks and Balances 2027",
-  "url": "https://youtu.be/zw-8CSZtDdU"
+  "title": "SOH CAH TOA Trigonometry for Beginners: Step by Step",
+  "url": "https://youtu.be/chW3t42Fc7s"
  },
  "course_rot": {
-  "math": 4,
+  "math": 5,
   "science": 2,
   "exam": 3,
   "humanities": 3
@@ -278,6 +289,7 @@
   "AP World History": 3,
   "Precalculus": 3,
   "SAT Reading & Writing": 1,
-  "AP US Government": 2
+  "AP US Government": 2,
+  "Trigonometry": 1
  }
 }
