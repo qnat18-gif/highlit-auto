@@ -45,7 +45,8 @@
   "ap gov interactions among branches: Checks and Balances 2027",
   "Boost Grades Fast | Study Skills Hack for 2027",
   "SOH CAH TOA Trigonometry for Beginners: Step by Step",
-  "Physics Help: Ohm's Law Current Calculation for 2027"
+  "Physics Help: Ohm's Law Current Calculation for 2027",
+  "ACT Math Help: Exponential Equations Step by Step 2027"
  ],
  "topics": [
   "P-value Interpretation in AP Statistics",
@@ -93,7 +94,8 @@
   "Interactions among the branches of government",
   "Interleaving Study Hack",
   "SOH CAH TOA Trigonometry",
-  "Physics Help: Ohm's Law Current Calculation"
+  "Physics Help: Ohm's Law Current Calculation",
+  "SAT Math Help: Solving Exponential Equations"
  ],
  "openers": [
   "AP in 40 seconds",
@@ -141,7 +143,8 @@
   "open with a bold claim, then promise to prove it",
   "Study hack",
   "open with a relatable student problem",
-  "Formula you must know"
+  "Formula you must know",
+  "SAT Math in 40 seconds"
  ],
  "series": [],
  "done": {
@@ -249,6 +252,9 @@
   ],
   "2026-12-13": [
    "long",
+   "short"
+  ],
+  "2026-12-14": [
    "short"
   ]
  },
