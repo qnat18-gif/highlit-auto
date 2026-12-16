@@ -46,7 +46,9 @@
   "Boost Grades Fast | Study Skills Hack for 2027",
   "SOH CAH TOA Trigonometry for Beginners: Step by Step",
   "Physics Help: Ohm's Law Current Calculation for 2027",
-  "ACT Math Help: Exponential Equations Step by Step 2027"
+  "ACT Math Help: Exponential Equations Step by Step 2027",
+  "AP Physics 1 Vectors and Projectile Motion: Step-by-Step 2027",
+  "Algebra 2 semester 1 review: Distributing Negatives"
  ],
  "topics": [
   "P-value Interpretation in AP Statistics",
@@ -95,7 +97,9 @@
   "Interleaving Study Hack",
   "SOH CAH TOA Trigonometry",
   "Physics Help: Ohm's Law Current Calculation",
-  "SAT Math Help: Solving Exponential Equations"
+  "SAT Math Help: Solving Exponential Equations",
+  "vectors and projectile motion",
+  "Algebra 2 semester 1 review"
  ],
  "openers": [
   "AP in 40 seconds",
@@ -144,7 +148,9 @@
   "Study hack",
   "open with a relatable student problem",
   "Formula you must know",
-  "SAT Math in 40 seconds"
+  "SAT Math in 40 seconds",
+  "open with a quick challenge question to the viewer",
+  "Common mistake"
  ],
  "series": [],
  "done": {
@@ -256,6 +262,10 @@
   ],
   "2026-12-14": [
    "short"
+  ],
+  "2026-12-15": [
+   "long",
+   "short"
   ]
  },
  "playlists": {
@@ -271,15 +281,16 @@
   "Precalculus Lessons": "PLMPh5jJMiPTI",
   "SAT Reading & Writing Lessons": "PLEqEGHfp2lGk",
   "AP US Government Lessons": "PLCHqscW6slsA",
-  "Trigonometry Lessons": "PLd24jtKQ6YbA"
+  "Trigonometry Lessons": "PLd24jtKQ6YbA",
+  "Physics Lessons": "PLVh3P5SMTxhE"
  },
  "last_long": {
-  "title": "SOH CAH TOA Trigonometry for Beginners: Step by Step",
-  "url": "https://youtu.be/chW3t42Fc7s"
+  "title": "AP Physics 1 Vectors and Projectile Motion: Step-by-Step 2027",
+  "url": "https://youtu.be/8b5Aomn4wII"
  },
  "course_rot": {
   "math": 5,
-  "science": 2,
+  "science": 3,
   "exam": 3,
   "humanities": 3
  },
@@ -296,6 +307,7 @@
   "Precalculus": 3,
   "SAT Reading & Writing": 1,
   "AP US Government": 2,
-  "Trigonometry": 1
+  "Trigonometry": 1,
+  "Physics": 2
  }
 }
