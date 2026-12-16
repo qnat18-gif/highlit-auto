@@ -48,7 +48,8 @@
   "Physics Help: Ohm's Law Current Calculation for 2027",
   "ACT Math Help: Exponential Equations Step by Step 2027",
   "AP Physics 1 Vectors and Projectile Motion: Step-by-Step 2027",
-  "Algebra 2 semester 1 review: Distributing Negatives"
+  "Algebra 2 semester 1 review: Distributing Negatives",
+  "percentage tricks: Find 16 percent of 50 fast for 2027"
  ],
  "topics": [
   "P-value Interpretation in AP Statistics",
@@ -99,7 +100,8 @@
   "Physics Help: Ohm's Law Current Calculation",
   "SAT Math Help: Solving Exponential Equations",
   "vectors and projectile motion",
-  "Algebra 2 semester 1 review"
+  "Algebra 2 semester 1 review",
+  "Mental Math Percentages"
  ],
  "openers": [
   "AP in 40 seconds",
@@ -150,7 +152,8 @@
   "Formula you must know",
   "SAT Math in 40 seconds",
   "open with a quick challenge question to the viewer",
-  "Common mistake"
+  "Common mistake",
+  "Mental math trick"
  ],
  "series": [],
  "done": {
@@ -265,6 +268,9 @@
   ],
   "2026-12-15": [
    "long",
+   "short"
+  ],
+  "2026-12-16": [
    "short"
   ]
  },
