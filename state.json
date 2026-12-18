@@ -50,7 +50,8 @@
   "AP Physics 1 Vectors and Projectile Motion: Step-by-Step 2027",
   "Algebra 2 semester 1 review: Distributing Negatives",
   "percentage tricks: Find 16 percent of 50 fast for 2027",
-  "AP Calculus AB: Intermediate Value Theorem Explained"
+  "AP Calculus AB: Intermediate Value Theorem Explained",
+  "Geometry midterm review: Triangle Angle Exterior Theorem 2027"
  ],
  "topics": [
   "P-value Interpretation in AP Statistics",
@@ -103,7 +104,8 @@
   "vectors and projectile motion",
   "Algebra 2 semester 1 review",
   "Mental Math Percentages",
-  "AP Calculus AB - Intermediate Value Theorem"
+  "AP Calculus AB - Intermediate Value Theorem",
+  "Geometry midterm review"
  ],
  "openers": [
   "AP in 40 seconds",
@@ -156,7 +158,8 @@
   "open with a quick challenge question to the viewer",
   "Common mistake",
   "Mental math trick",
-  "AP in 40 seconds"
+  "AP in 40 seconds",
+  "Can you solve it?"
  ],
  "series": [],
  "done": {
@@ -277,6 +280,9 @@
    "short"
   ],
   "2026-12-17": [
+   "short"
+  ],
+  "2026-12-18": [
    "short"
   ]
  },
