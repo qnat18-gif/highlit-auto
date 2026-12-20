@@ -52,7 +52,9 @@
   "percentage tricks: Find 16 percent of 50 fast for 2027",
   "AP Calculus AB: Intermediate Value Theorem Explained",
   "Geometry midterm review: Triangle Angle Exterior Theorem 2027",
-  "Stop Block Studying! | Study Skills Hack 2027"
+  "Stop Block Studying! | Study Skills Hack 2027",
+  "ap calc ab unit 3 help: Chain Rule Explained for 2027",
+  "Geometry help: Triangle Exterior Angle Theorem for 2027"
  ],
  "topics": [
   "P-value Interpretation in AP Statistics",
@@ -107,7 +109,9 @@
   "Mental Math Percentages",
   "AP Calculus AB - Intermediate Value Theorem",
   "Geometry midterm review",
-  "Interleaving Study Technique for Fall Midterms 2027"
+  "Interleaving Study Technique for Fall Midterms 2027",
+  "The Chain Rule",
+  "Triangle Angle Exterior Theorem"
  ],
  "openers": [
   "AP in 40 seconds",
@@ -162,7 +166,9 @@
   "Mental math trick",
   "AP in 40 seconds",
   "Can you solve it?",
-  "Study hack"
+  "Study hack",
+  "open with a mini story (3 sentences max)",
+  "Formula you must know"
  ],
  "series": [],
  "done": {
@@ -290,6 +296,10 @@
   ],
   "2026-12-19": [
    "short"
+  ],
+  "2026-12-20": [
+   "long",
+   "short"
   ]
  },
  "playlists": {
@@ -306,14 +316,15 @@
   "SAT Reading & Writing Lessons": "PLEqEGHfp2lGk",
   "AP US Government Lessons": "PLCHqscW6slsA",
   "Trigonometry Lessons": "PLd24jtKQ6YbA",
-  "Physics Lessons": "PLVh3P5SMTxhE"
+  "Physics Lessons": "PLVh3P5SMTxhE",
+  "AP Calculus AB Lessons": "PLKVBZd7mXURU"
  },
  "last_long": {
-  "title": "AP Physics 1 Vectors and Projectile Motion: Step-by-Step 2027",
-  "url": "https://youtu.be/8b5Aomn4wII"
+  "title": "ap calc ab unit 3 help: Chain Rule Explained for 2027",
+  "url": "https://youtu.be/M2BezP4juLo"
  },
  "course_rot": {
-  "math": 5,
+  "math": 6,
   "science": 3,
   "exam": 3,
   "humanities": 3
@@ -332,6 +343,7 @@
   "SAT Reading & Writing": 1,
   "AP US Government": 2,
   "Trigonometry": 1,
-  "Physics": 2
+  "Physics": 2,
+  "AP Calculus AB": 3
  }
 }
