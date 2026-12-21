@@ -54,7 +54,8 @@
   "Geometry midterm review: Triangle Angle Exterior Theorem 2027",
   "Stop Block Studying! | Study Skills Hack 2027",
   "ap calc ab unit 3 help: Chain Rule Explained for 2027",
-  "Geometry help: Triangle Exterior Angle Theorem for 2027"
+  "Geometry help: Triangle Exterior Angle Theorem for 2027",
+  "SAT Math Help: Difference of Squares Problem 2027"
  ],
  "topics": [
   "P-value Interpretation in AP Statistics",
@@ -111,7 +112,8 @@
   "Geometry midterm review",
   "Interleaving Study Technique for Fall Midterms 2027",
   "The Chain Rule",
-  "Triangle Angle Exterior Theorem"
+  "Triangle Angle Exterior Theorem",
+  "SAT Math Help"
  ],
  "openers": [
   "AP in 40 seconds",
@@ -168,7 +170,8 @@
   "Can you solve it?",
   "Study hack",
   "open with a mini story (3 sentences max)",
-  "Formula you must know"
+  "Formula you must know",
+  "SAT Math in 40 seconds"
  ],
  "series": [],
  "done": {
@@ -299,6 +302,9 @@
   ],
   "2026-12-20": [
    "long",
+   "short"
+  ],
+  "2026-12-21": [
    "short"
   ]
  },
