@@ -56,7 +56,8 @@
   "ap calc ab unit 3 help: Chain Rule Explained for 2027",
   "Geometry help: Triangle Exterior Angle Theorem for 2027",
   "SAT Math Help: Difference of Squares Problem 2027",
-  "Geometry help: Angle Addition Postulate for 2027 Exams"
+  "Geometry help: Angle Addition Postulate for 2027 Exams",
+  "percentage tricks: Find 24 percent of 50 fast for 2027"
  ],
  "topics": [
   "P-value Interpretation in AP Statistics",
@@ -115,7 +116,8 @@
   "The Chain Rule",
   "Triangle Angle Exterior Theorem",
   "SAT Math Help",
-  "Geometry Angle Addition Postulate"
+  "Geometry Angle Addition Postulate",
+  "percentage tricks"
  ],
  "openers": [
   "AP in 40 seconds",
@@ -174,7 +176,8 @@
   "open with a mini story (3 sentences max)",
   "Formula you must know",
   "SAT Math in 40 seconds",
-  "Common mistake"
+  "Common mistake",
+  "Mental math trick"
  ],
  "series": [],
  "done": {
@@ -311,6 +314,9 @@
    "short"
   ],
   "2026-12-22": [
+   "short"
+  ],
+  "2026-12-23": [
    "short"
   ]
  },
