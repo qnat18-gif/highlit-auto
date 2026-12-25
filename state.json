@@ -58,7 +58,8 @@
   "SAT Math Help: Difference of Squares Problem 2027",
   "Geometry help: Angle Addition Postulate for 2027 Exams",
   "percentage tricks: Find 24 percent of 50 fast for 2027",
-  "AP Calculus Help: Power Rule Made Easy 2027"
+  "AP Calculus Help: Power Rule Made Easy 2027",
+  "Geometry help: Solve for x Angle Theorem 2027"
  ],
  "topics": [
   "P-value Interpretation in AP Statistics",
@@ -119,7 +120,8 @@
   "SAT Math Help",
   "Geometry Angle Addition Postulate",
   "percentage tricks",
-  "AP Calculus AB Unit 2 Derivative Rules"
+  "AP Calculus AB Unit 2 Derivative Rules",
+  "Geometry help"
  ],
  "openers": [
   "AP in 40 seconds",
@@ -180,7 +182,8 @@
   "SAT Math in 40 seconds",
   "Common mistake",
   "Mental math trick",
-  "AP in 40 seconds"
+  "AP in 40 seconds",
+  "Can you solve it?"
  ],
  "series": [],
  "done": {
@@ -323,6 +326,9 @@
    "short"
   ],
   "2026-12-24": [
+   "short"
+  ],
+  "2026-12-25": [
    "short"
   ]
  },
