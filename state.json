@@ -60,7 +60,9 @@
   "percentage tricks: Find 24 percent of 50 fast for 2027",
   "AP Calculus Help: Power Rule Made Easy 2027",
   "Geometry help: Solve for x Angle Theorem 2027",
-  "Study Skills Help: Pomodoro Technique for 2027 Exams"
+  "Study Skills Help: Pomodoro Technique for 2027 Exams",
+  "ap statistics exploring one variable data review for 2027",
+  "Geometry help: Pythagorean Theorem Step by Step 2027"
  ],
  "topics": [
   "P-value Interpretation in AP Statistics",
@@ -123,7 +125,9 @@
   "percentage tricks",
   "AP Calculus AB Unit 2 Derivative Rules",
   "Geometry help",
-  "Pomodoro Technique Study Skills for 2027"
+  "Pomodoro Technique Study Skills for 2027",
+  "AP Statistics Exploring One-Variable Data Review",
+  "Pythagorean Theorem"
  ],
  "openers": [
   "AP in 40 seconds",
@@ -186,7 +190,9 @@
   "Mental math trick",
   "AP in 40 seconds",
   "Can you solve it?",
-  "Study hack"
+  "Study hack",
+  "open with a quick challenge question to the viewer",
+  "Formula you must know"
  ],
  "series": [],
  "done": {
@@ -336,6 +342,10 @@
   ],
   "2026-12-26": [
    "short"
+  ],
+  "2026-12-27": [
+   "long",
+   "short"
   ]
  },
  "playlists": {
@@ -353,14 +363,15 @@
   "AP US Government Lessons": "PLCHqscW6slsA",
   "Trigonometry Lessons": "PLd24jtKQ6YbA",
   "Physics Lessons": "PLVh3P5SMTxhE",
-  "AP Calculus AB Lessons": "PLKVBZd7mXURU"
+  "AP Calculus AB Lessons": "PLKVBZd7mXURU",
+  "AP Statistics Lessons": "PLNzdhf2Ub_8Y"
  },
  "last_long": {
-  "title": "ap calc ab unit 3 help: Chain Rule Explained for 2027",
-  "url": "https://youtu.be/M2BezP4juLo"
+  "title": "ap statistics exploring one variable data review for 2027",
+  "url": "https://youtu.be/mQ1Xme3Bl30"
  },
  "course_rot": {
-  "math": 6,
+  "math": 7,
   "science": 3,
   "exam": 3,
   "humanities": 3
@@ -380,6 +391,7 @@
   "AP US Government": 2,
   "Trigonometry": 1,
   "Physics": 2,
-  "AP Calculus AB": 3
+  "AP Calculus AB": 3,
+  "AP Statistics": 1
  }
 }
