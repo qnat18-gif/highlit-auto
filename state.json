@@ -63,7 +63,8 @@
   "Study Skills Help: Pomodoro Technique for 2027 Exams",
   "ap statistics exploring one variable data review for 2027",
   "Geometry help: Pythagorean Theorem Step by Step 2027",
-  "SAT Math Help: Exponential Equations Step by Step 2027"
+  "SAT Math Help: Exponential Equations Step by Step 2027",
+  "Geometry help: Solve for x Angle Bisector 2027"
  ],
  "topics": [
   "P-value Interpretation in AP Statistics",
@@ -129,7 +130,8 @@
   "Pomodoro Technique Study Skills for 2027",
   "AP Statistics Exploring One-Variable Data Review",
   "Pythagorean Theorem",
-  "SAT Math Help: Solving Exponential Equations 2027"
+  "SAT Math Help: Solving Exponential Equations 2027",
+  "Geometry Angle Bisector Help 2027"
  ],
  "openers": [
   "AP in 40 seconds",
@@ -195,7 +197,8 @@
   "Study hack",
   "open with a quick challenge question to the viewer",
   "Formula you must know",
-  "SAT Math in 40 seconds"
+  "SAT Math in 40 seconds",
+  "Common mistake"
  ],
  "series": [],
  "done": {
@@ -351,6 +354,9 @@
    "short"
   ],
   "2026-12-28": [
+   "short"
+  ],
+  "2026-12-29": [
    "short"
   ]
  },
