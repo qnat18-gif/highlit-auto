@@ -66,7 +66,8 @@
   "SAT Math Help: Exponential Equations Step by Step 2027",
   "Geometry help: Solve for x Angle Bisector 2027",
   "mental math help: Square 75 fast for 2027 exams",
-  "Geometry help: Exterior Angle Theorem Step by Step 2027"
+  "Geometry help: Exterior Angle Theorem Step by Step 2027",
+  "Study Skills Help: Active Recall for 2027 Exams"
  ],
  "topics": [
   "P-value Interpretation in AP Statistics",
@@ -135,7 +136,8 @@
   "SAT Math Help: Solving Exponential Equations 2027",
   "Geometry Angle Bisector Help 2027",
   "Mental math help: Square 75 fast for your exams",
-  "Geometry"
+  "Geometry",
+  "Study skills"
  ],
  "openers": [
   "AP in 40 seconds",
@@ -204,7 +206,8 @@
   "SAT Math in 40 seconds",
   "Common mistake",
   "Mental math trick",
-  "Can you solve it?"
+  "Can you solve it?",
+  "Study hack"
  ],
  "series": [],
  "done": {
@@ -369,6 +372,9 @@
    "short"
   ],
   "2027-01-01": [
+   "short"
+  ],
+  "2027-01-02": [
    "short"
   ]
  },
